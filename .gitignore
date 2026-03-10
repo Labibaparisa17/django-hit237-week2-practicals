@@ -1,0 +1,28 @@
+# Environment
+venv/
+.venv/
+env/
+*.egg-info/
+
+# Django
+*.py[cod]
+__pycache__/
+*.so
+db.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Byte-compiled / optimized / DLL files
+*.pyo
+*.pyd
+
+# Distribution
+build/
+dist/
+*.egg
